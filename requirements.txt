@@ -1,0 +1,11 @@
+sqlalchemy-hana
+pandas
+python-dotenv
+numpy
+matplotlib
+seaborn
+statsmodels
+statsforecast
+utilsforecast
+scikit-learn
+xgboost
