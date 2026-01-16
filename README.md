@@ -1,0 +1,1 @@
+# detaysoft-sunum
